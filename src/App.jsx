@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 
-const NOTION_RETURN_URL = import.meta.env.VITE_NOTION_RETURN_URL || '#';
+const NOTION_RETURN_URL = import.meta.env.VITE_NOTION_RETURN_URL || 'https://www.notion.so/34a689adcb478082944adeda22bdf18a?pvs=21';
 
 const questions = [
   {
